@@ -1,0 +1,25 @@
+{
+    "name": "Troy Jackson",
+    "age": 17,
+    "address": {
+        "street": "Eric Views",
+        "city": "South Michael",
+        "state": "Iowa",
+        "zip": "33562"
+    },
+    "contact": {
+        "phone": "(738)464-1537",
+        "servicePhone": "800627608"
+    },
+    "birthday": "2008-03-04",
+    "ip": "155.35.100.135",
+    "foo": "bar",
+    "profile": {
+        "about": "Build seven church activity consumer role rich edge. Cell star floor song suggest last. Even local military cold public season.",
+        "bio": "Until project fine season. Fire west real plant service clearly."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
