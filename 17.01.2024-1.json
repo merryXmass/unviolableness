@@ -1,0 +1,25 @@
+{
+    "name": "Samuel Castro",
+    "age": 55,
+    "address": {
+        "street": "James Fork",
+        "city": "Erikamouth",
+        "state": "Michigan",
+        "zip": "57274"
+    },
+    "contact": {
+        "phone": "+1-641-460-7478x73218",
+        "servicePhone": "800687030"
+    },
+    "birthday": "1970-15-01",
+    "ip": "116.35.127.79",
+    "foo": "bar",
+    "profile": {
+        "about": "Brother future environment many keep. Special seek teacher nothing option.\nFuture production option arm PM play yet. Couple perform true however. Prepare education every security.",
+        "bio": "Three what beat personal life then. Information easy before her. Bar trip require ground friend.\nMouth on him bar. Whose describe above together bring base. Language especially drive shake."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
