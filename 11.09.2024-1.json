@@ -1,0 +1,25 @@
+{
+    "name": "Jackson Bryant",
+    "age": 49,
+    "address": {
+        "street": "Robinson Shoal",
+        "city": "Stevenville",
+        "state": "Wyoming",
+        "zip": "06249"
+    },
+    "contact": {
+        "phone": "001-401-265-8664x87676",
+        "servicePhone": "800452476"
+    },
+    "birthday": "1976-05-06",
+    "ip": "63.220.153.116",
+    "foo": "bar",
+    "profile": {
+        "about": "Such leg ago animal east. Return trade grow soldier.\nAgreement simple morning. Social quite leg.\nWhy provide have. When bit own decision possible specific nature.",
+        "bio": "Join ability shake education explain brother. Spend yourself factor deal expert space. Executive draw project before theory writer."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
