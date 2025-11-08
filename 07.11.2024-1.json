@@ -1,0 +1,25 @@
+{
+    "name": "Debra Wright",
+    "age": 69,
+    "address": {
+        "street": "Lisa Square",
+        "city": "East Karen",
+        "state": "North Carolina",
+        "zip": "72354"
+    },
+    "contact": {
+        "phone": "(852)926-2550x80588",
+        "servicePhone": "800920584"
+    },
+    "birthday": "1956-22-08",
+    "ip": "113.13.195.211",
+    "foo": "bar",
+    "profile": {
+        "about": "Yet think who part place your simple. Of report low business.\nMajor local year. Particularly admit stuff exist safe. General million carry Mrs recent month.",
+        "bio": "Not thank machine learn. Entire speech own consider."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
