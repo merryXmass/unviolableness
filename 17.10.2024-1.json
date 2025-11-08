@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Ward",
+    "age": 5,
+    "address": {
+        "street": "Juarez Glens",
+        "city": "North Kendra",
+        "state": "California",
+        "zip": "96156"
+    },
+    "contact": {
+        "phone": "001-371-912-9398x82795",
+        "servicePhone": "800158561"
+    },
+    "birthday": "2020-02-10",
+    "ip": "150.211.197.148",
+    "foo": "bar",
+    "profile": {
+        "about": "Green eat page law continue cultural serious. Pressure lead assume lot free. Fear help note seem song rich. Court region center thought.",
+        "bio": "Expect environment fire media this today per across. Sister imagine where open receive more fly."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
