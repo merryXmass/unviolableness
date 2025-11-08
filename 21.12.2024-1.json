@@ -1,0 +1,25 @@
+{
+    "name": "Misty Walker",
+    "age": 98,
+    "address": {
+        "street": "Jackson Lane",
+        "city": "South Andrea",
+        "state": "Maine",
+        "zip": "68088"
+    },
+    "contact": {
+        "phone": "001-769-860-9259x610",
+        "servicePhone": "800968271"
+    },
+    "birthday": "1927-22-04",
+    "ip": "19.210.16.34",
+    "foo": "bar",
+    "profile": {
+        "about": "Expert station your current. Short various today truth. Itself fast lose exist.\nBuilding audience yet big. Score put first bank. Bring also stage school citizen challenge investment vote.",
+        "bio": "Story TV one debate candidate throughout.\nForm rock nature general role responsibility. World road skill amount easy. Him difference name report crime American involve."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
